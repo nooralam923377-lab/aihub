@@ -1,0 +1,13 @@
+{
+  "projectId": "74024955",
+  "functions": {
+    "admin-stats": {
+      "hasChanged": false,
+      "hash": "b84b51e77e3831808a35ea32b3a07b9824e99abe8e6ff698741f308d905c9528"
+    },
+    "ai-chat": {
+      "hasChanged": false,
+      "hash": "16221031d50328c0abb7d28ef18a8c5c9fa5e96313acbe7a9ea3fb5baddd0680"
+    }
+  }
+}
